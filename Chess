@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Knight’s Watch | Chess Club</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>♟ Knight’s Watch</h1>
+    <p>Watching the game. Shaping champions.</p>
+</header>
+
+<nav>
+    <a href="#about">About</a>
+    <a href="#events">Events</a>
+    <a href="#tournaments">Tournaments</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<section id="about">
+    <h2>About Knight’s Watch</h2>
+    <p>
+        Knight’s Watch is a chess platform dedicated to promoting competitive,
+        social, and developmental chess activities. We organise tournaments,
+        training sessions, and community events throughout the year.
+    </p>
+</section>
+
+<section id="events">
+    <h2>Upcoming Events</h2>
+    <ul>
+        <li>🟦 Weekly Practice – Tuesdays & Thursdays (17h00–19h00)</li>
+        <li>♟ Welcome Tournament – February 2026</li>
+        <li>🏫 O-Week Chess Activation</li>
+    </ul>
+</section>
+
+<section id="tournaments">
+    <h2>Upcoming Tournaments</h2>
+
+    <div class="card">
+        <h3>Knight’s Watch Open</h3>
+        <p><strong>Date:</strong> 15 March 2026</p>
+        <p><strong>Format:</strong> Classical</p>
+    </div>
+
+    <div class="card">
+        <h3>Rapid Showdown</h3>
+        <p><strong>Date:</strong> 20 June 2026</p>
+        <p><strong>Format:</strong> Rapid</p>
+    </div>
+
+    <div class="card">
+        <h3>Year-End Championship</h3>
+        <p><strong>Date:</strong> October 2026</p>
+        <p><strong>Format:</strong> Classical</p>
+    </div>
+</section>
+
+<section id="contact">
+    <h2>Contact Us</h2>
+    <p>Email: <strong>knightswatch@chess.org</strong></p>
+    <p>Phone: <strong>+27 79 000 0000</strong></p>
+    <p>Location: University / Community Chess Club</p>
+</section>
+
+<footer>
+    <p>© 2026 Knight’s Watch | All Rights Reserved</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
